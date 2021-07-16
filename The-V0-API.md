@@ -8,4 +8,4 @@ Our "version zero" API documentation exists as a comprehensive description of th
 
 # Contributing
 
-Anyone with access to the repo may edit the wiki. However, you must get approval from the project lead (currently @Matt-Hurd) before making breaking changes. In general, if you want to see a feature added, the best thing to do is to create an issue or come discuss it with us on our discord server.
+Anyone with access to the repo may edit the wiki. However, you must get approval from the project lead (currently [@Matt-Hurd](https://github.com/Matt-Hurd) / Lost_IC in Discord) before making breaking changes. In general, if you want to see a feature added, the best thing to do is to create an issue or come discuss it with us on our discord server.
